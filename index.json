@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "name": "DeskChat Pal 官方技能",
+  "updatedAt": "2026-12-13T16:04:31.882Z",
+  "skills": [
+    {
+      "id": "model-pull",
+      "name": "模型拉取",
+      "description": "检测本机硬件，推荐并引导下载合适的本地模型",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-13",
+      "author": "sasakds",
+      "tags": [],
+      "path": "skills/model-pull/SKILL.md",
+      "sizeBytes": 1178,
+      "sha256": "d83c529929d7e28af1866d699cd03fa19b1fdd1eaa998312270ee313267787da"
+    }
+  ]
+}
