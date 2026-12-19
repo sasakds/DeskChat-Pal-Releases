@@ -37,6 +37,53 @@ DeskChat Pal（以下简称"本软件"）为**专有软件（闭源）**，
     https://github.com/facebook/react
   * marked — MIT License
     https://github.com/markedjs/marked
+  * ExcelJS — MIT License
+    https://github.com/exceljs/exceljs
+  * mdgate converters（@mdgate/wps 及其子包） — MIT License
+    https://github.com/mdgate/converters
+  * QuickJS / quickjs-emscripten（quickjs-emscripten-core、@jitl/quickjs-wasmfile-release-sync、@jitl/quickjs-ffi-types） — MIT License
+    https://github.com/justjake/quickjs-emscripten
+    随附许可证：electron/vendor/quickjs/node_modules 下各包 LICENSE；用于插件隔离沙箱，不向插件暴露宿主 Node/Electron 能力。
+  * yaml（JavaScript YAML 解析器） — ISC License
+    https://github.com/eemeli/yaml
+    随附许可证：electron/vendor/yaml/LICENSE；用于安全解析 DSH 兼容插件的 cordis.patch.yml，不执行 !!js 等自定义标签。
+  * docx — MIT License
+    https://github.com/dolanmiu/docx
+  * PptxGenJS — MIT License
+    https://github.com/gitbrent/PptxGenJS
+  * JSZip — MIT License 或 GPL-3.0-or-later（本软件按 MIT 使用）
+    https://github.com/Stuk/jszip
+  * node-qrcode — MIT License
+    https://github.com/soldair/node-qrcode
+  * 微信 ClawBot / iLink 协议适配 — 参考腾讯开源项目 @tencent-weixin/openclaw-weixin（MIT License）
+    https://github.com/Tencent/openclaw-weixin
+    其许可证声明如下：
+
+    Tencent is pleased to support the open source community by making openclaw-weixin available.
+    Copyright (C) 2026 Tencent. All rights reserved.
+    openclaw-weixin is licensed under the MIT.
+
+    Permission is hereby granted, free of charge, to any person obtaining
+    a copy of this software and associated documentation files (the
+    "Software"), to deal in the Software without restriction, including
+    without limitation the rights to use, copy, modify, merge, publish,
+    distribute, sublicense, and/or sell copies of the Software, and to
+    permit persons to whom the Software is furnished to do so, subject to
+    the following conditions:
+
+    The above copyright notice and this permission notice shall be
+    included in all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+    EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+    IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+    SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+    微信 ClawBot 是腾讯/微信提供的通道；是否可用、消息能否送达受微信
+    服务及账号状态影响。使用者应遵守微信的服务条款。
 
 本地大模型推理组件（llama.cpp / llama-server）与本软件分别分发，
 不属于本软件的一部分，其许可证以该组件自身发布内容为准。
